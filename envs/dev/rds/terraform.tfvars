@@ -1,0 +1,15 @@
+db_identifier        = "mysql-db"
+allocated_storage    = 20
+engine               = "mysql"
+engine_version       = "8.0"
+instance_class       = "db.t3.micro"
+username             = "admin"
+password             = "DevPassword123!"
+db_name              = "devdb"
+parameter_group_name = "default.mysql8.0"
+skip_final_snapshot  = true
+multi_az             = false
+publicly_accessible  = true
+vpc_security_group_ids = ["sg-1234567890abcdef"]
+db_subnet_group_name = "dev-db-subnet-group"
+backup_retention_period = 1

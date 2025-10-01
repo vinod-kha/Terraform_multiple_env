@@ -1,0 +1,15 @@
+db_identifier        = "mysql-db"
+allocated_storage    = 100
+engine               = "mysql"
+engine_version       = "8.0"
+instance_class       = "db.t3.medium"
+username             = "admin"
+password             = "ProdPassword123!"
+db_name              = "proddb"
+parameter_group_name = "default.mysql8.0"
+skip_final_snapshot  = false
+multi_az             = true
+publicly_accessible  = false
+vpc_security_group_ids = ["sg-abcdef1234567890"]
+db_subnet_group_name = "prod-db-subnet-group"
+backup_retention_period = 7
